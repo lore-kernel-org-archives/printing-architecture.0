@@ -1,50 +1,50 @@
 Authentication-Results: smtp.subspace.kernel.org; arc=none smtp.remote-ip=173.255.209.91
 ARC-Seal: i=1; d=subspace.kernel.org; s=arc20261015; a=rsa-sha256; cv=none;
-	t=1795794416;
-	b=dTbpw45bV+DM+IstD6rTEUgYw/psSahgEy06ARSIgDmWBwi2oEiW2Ya5YcqFTGwm2gD5
-	 IVbnvW2CcDID0xKZsDGuKoBoPiJSl8laOa64KEFzF+lPKdfTpN20NCB4ds/NfKZYJNfM8
-	 wYXG5291FMq00AndawG6k0w4+IuMy1H+4RtCoBus0R6ns8oIOj07+0qezEDEwSy9Wdhrk
-	 ippwGNNo1fVi1xOnB2Zx7/0oGTPj9NhpH3AGItRyKr+XLL6XB5FQi6r+qYprunELjsYDd
-	 dwgd2k+4dQzOi6rhQ7qJaZVHLnxrFJGYi//FUKrjR+30x2zaHfM2ZdTgQNyie9ZegPw==
+	t=1795794544;
+	b=aPlM8CdqSFXPDb5ul6WCHEPuCyWDZ9BrYwfncemjNx7KiPsbaRtdXH+jJz4t3MFuTQP/
+	 QJsXuFUtoYPHdIEHeC69lF7oa8XuXbmuiyHUTBAQyCNZNvHtLNgP4lwA/ZAntFB6+1ZsN
+	 QPjF9XQqHT/fOxDvw4+jJaZbTpJFdoLeo3hZnNOqK66eFASKNcCmK6qI62719hem3EM7M
+	 hRRKw4u1tt+jhnI1g6qmByTeKKk202M80U5ew4HxD7I2uPVy3bVBJdMS2iWkD1ACSOBS6
+	 oQ2CXVl/A1/suSlaQam16y7BOML2bmS097dpDAkVKPVYzDDqG7gWQCvaJxyHjpBIYkQ==
 ARC-Message-Signature: i=1; d=subspace.kernel.org; s=arc20261015;
-	a=rsa-sha256; c=relaxed/relaxed; t=1795794416;
+	a=rsa-sha256; c=relaxed/relaxed; t=1795794544;
 	h=DMARC-Filter:Received:DKIM-Filter:DKIM-Signature:From:Content-Type:
 	 Content-Transfer-Encoding:Mime-Version:Date:Subject:Message-Id:To:
 	 X-Mailer;
-	bh=qpSB43fUiLlTci6kEmVZo8Fpm3DBguW9Sf61K6eDCH4=;
-	b=Tu/UVq+Kpk+nJdidc0fYppl7dqMc7Mq2wnIgaK4Au7s4Sn3AjEWDvTNWcBHoZdHcGq7l
-	 veGVTF7Tb2fQzTP9jaM2oX0eAXzZxYX2zo2pB3KamINebtIo2okp0r+9AVPfLxFqbKuXI
-	 fQjT5BNa6dmPwjmz2FUV1NuHirtbBIOxvkno7VtZ273aZ3WReSCJLVxxOhxRbOhv2xiz/
-	 kJccfk5GN3/AYkaSpD+VFpzJ+3ueHV+vPMEFolMZ46oFJmYcT3ZzTx73UWKXKtUHBRcH/
-	 Au7qINoEvEvFGtcPSqaWR1pTH0SvDeeOjB8m/uMqtk5zEI/nifeFdQr4u9tVho85sWw==
+	bh=zo7LWgNHI55xwpST3Sv7wF9Ct6NIDVhRHWxjlNGsohA=;
+	b=hK9CX+tfHeKKo75tZEU5zkxATfhyKXO1KUWcC9NNWf8FzWEMw50Gt5e3yKMCvUWlt1Zn
+	 U1fydwbmQ4TYo8SHeuFhO8TauT8UZz6BP8oWavt8vYfbYg95j45Bs0PCZlvtv0YlBPyc9
+	 lgv4bE8Wi3Qtvamnk7Xokdee9syTRDSzOzpDn3bvJvLUuzDFnWhdEGbgoIMPrNdPiKjU8
+	 ofzu3bQbG39N01AFgy3HuKhmMyVbKykuh6OdO9eTfSj+DQ2Idfs4EZdl7Bjo78ttSSH9F
+	 Zg/VBSpdaLmyOgyJ9l8vnkJ7kzAiFo8w1hEvaDQRbLMsRhkslIVu3rfrW8+qeOI9LvA==
 ARC-Authentication-Results: i=1; smtp.subspace.kernel.org; 
 	dmarc=pass header.from=msweet.org;
 	spf=pass smtp.mailfrom=msweet.org;
-	dkim=pass header.d=msweet.org header.i=@msweet.org header.a=rsa-sha256 header.s=default header.b=d90EH1Hh;
+	dkim=pass header.d=msweet.org header.i=@msweet.org header.a=rsa-sha256 header.s=default header.b=ImeClhBM;
 	arc=none smtp.remote-ip=173.255.209.91
 Received: from mail.msweet.org (mail.msweet.org [173.255.209.91])
 	(using TLSv1.2 with cipher ECDHE-ECDSA-AES256-GCM-SHA384 (256/256 bits))
 	(No client certificate requested)
-	by smtp.subspace.kernel.org (Postfix) with ESMTPS id 25BE0606A31E
-	for <printing-architecture@lists.linux.dev>; Fri, 27 Nov 2026 15:46:55 +0000 (UTC)
-DMARC-Filter: OpenDMARC Filter v1.4.2 smtp.subspace.kernel.org 25BE0606A31E
+	by smtp.subspace.kernel.org (Postfix) with ESMTPS id 86E18606A31C
+	for <printing-architecture@lists.linux.dev>; Fri, 27 Nov 2026 15:49:04 +0000 (UTC)
+DMARC-Filter: OpenDMARC Filter v1.4.2 smtp.subspace.kernel.org 86E18606A31C
 Authentication-Results: smtp.subspace.kernel.org; dmarc=pass (p=quarantine dis=none) header.from=msweet.org
 Authentication-Results: smtp.subspace.kernel.org; spf=pass smtp.mailfrom=msweet.org
 Authentication-Results: smtp.subspace.kernel.org;
-	dkim=pass (1024-bit key, unprotected) header.d=msweet.org header.i=@msweet.org header.a=rsa-sha256 header.s=default header.b=d90EH1Hh
+	dkim=pass (1024-bit key) header.d=msweet.org header.i=@msweet.org header.a=rsa-sha256 header.s=default header.b=ImeClhBM
 Received: from smtpclient.apple (cbl-66-186-76-47.vianet.ca [66.186.76.47])
 	(using TLSv1.2 with cipher ECDHE-RSA-AES256-GCM-SHA384 (256/256 bits))
 	(No client certificate requested)
-	by mail.msweet.org (Postfix) with ESMTPSA id 645498247A;
-	Fri, 27 Nov 2026 15:46:49 +0000 (UTC)
-DKIM-Filter: OpenDKIM Filter v2.11.0 mail.msweet.org 645498247A
+	by mail.msweet.org (Postfix) with ESMTPSA id 5987A8247A;
+	Fri, 27 Nov 2026 15:49:03 +0000 (UTC)
+DKIM-Filter: OpenDKIM Filter v2.11.0 mail.msweet.org 5987A8247A
 DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/simple; d=msweet.org;
-	s=default; t=1795794409;
-	bh=5lh6ZfAdKdiafxwQngCGIvYLn1Qao9HXy+qWlHAxH2M=;
+	s=default; t=1795794543;
+	bh=PEjc5ffLIaOtUlOwrfcUqfPrsbCCIQqAhJyco0sXuqw=;
 	h=From:Date:Subject:To:From;
-	b=d90EH1HhM0CIH8R6Esa9II0hSX1DEYk0HRZCTumjM1PRP42hO/Xb1JOgF7B2Q1vwM
-	 M7dfCDgalF9KnSoxsTv3+LkfpvvMihQDr9qnWbSz4LJcib4rFChcJL8+lIyDmdZNxQ
-	 Lbwjbi28837ismoCNjKmNZD/Em8XgSSNZEwz9GRI=
+	b=ImeClhBMFXe29e2quZuNv47omqCw2vdSxkn9hARHGyJBAqNkjKvuR28Z2QgiKPZIh
+	 O//XUGUcRhFnGHoB9Xob4ikQ+xzdZUI1IBgE6grY4uIw0s1B11BJp/++K/WW8vlrVd
+	 XspEk1DfpVR5HXppgshBWpT2qxrz0jB2rCiZJU5M=
 From: Michael Sweet <msweet@msweet.org>
 Content-Type: text/plain;
 	charset=us-ascii
@@ -58,53 +58,55 @@ List-Unsubscribe: <mailto:printing-architecture+unsubscribe@lists.linux.dev>
 List-Owner: <mailto:printing-architecture+owner@lists.linux.dev>
 Precedence: list
 Mime-Version: 1.0 (Mac OS X Mail 16.0 \(3901.300.60\))
-Date: Fri, 27 Nov 2026 10:46:38 -0500
-Subject: libcups v3.0.5
-Message-Id: <DD5EC31E-E9FC-4B59-B0E1-4790091B8B21@msweet.org>
+Date: Fri, 27 Nov 2026 10:48:52 -0500
+Subject: PAPPL v1.4.13
+Message-Id: <897DFF64-1460-4137-BC5E-58A7F3DB99BE@msweet.org>
 To: OpenPrinting <printing-architecture@lists.linux.dev>
 X-Mailer: Apple Mail (2.3901.300.60)
 
 All,
 
-libcups v3.0.5 is a bug fix release:
+PAPPL v1.4.13 is now available for download and is a bug fix release:
 
-    https://github.com/OpenPrinting/libcups/releases/tag/v3.0.5
+    https://github.com/michaelrsweet/pappl/releases/tag/v1.4.13
 
 Changes include:
 
-- SECURITY-4.3: The IPP parser workaround for broken out-of-band values =
-could yield NULL string pointers that later caused a crash =
-(GHSA-x75c-fjjg-wmmp)
-- Updated the HTTP parser to strip trailing whitespace in header values, =
-reject unknown transfer encodings (Issue #208)
-- Updated the HTTP parser to skip trailer headers and chunk extensions =
-(Issue #211)
-- Updated `cupsGetCrentialsTrust` validation of site certificates (Issue =
-#213)
-- Updated the HTTP parser to validate Content-Length values (Issue #219)
-- Updated the IPP file and message parsers to use the same nesting limit =
-(Issue #222)
-- Fixed `ipptransform` annotation support (Issue #71)
-- Fixed `httpAddrListen` error handling on Windows (Issue #210)
-- Fixed an `ippfind` quoting issue on Windows (Issue #212)
-- Fixed issue with subjectAltName matching with OpenSSL (Issue #214)
-- Fixed management of name/textWithLanguage language identifiers (Issue =
-#215, Issue #230)
-- Fixed a page counting issue in `ipptransform` (Issue #216)
-- Fixed error handling in `cupsJWTMakePrivateKey` and =
-`cupsOAuthMakeBase64Random` when generating random data (Issue #217)
-- Fixed a race condition with `cupsThreadCreate` on Windows (Issue #218)
-- Fixed a DNS-SD unquoting issue when enumerating destinations (Issue =
-#224)
-- Fixed Host: validation of IP addresses in `ippeveprinter` (Issue #225)
-- Fixed validation of CSRs (Issue #227)
-- Fixed a potential TXT record overflow in the Windows version of =
-`cupsDNSSDServiceAdd` (Issue #228)
-- Fixed potential spool directory issues in `ippeveprinter` (Issue #231)
-- Fixed certificate memory leak in OpenSSL code (Issue #233)
-- Fixed SYSTEM crypto options for GNU TLS (Issue #234)
-- Fixed a memory leak on HTTP connections if the content coding for the =
-current request or response is interrupted.
+- SECURITY-4.3: Fixed a bug in Release-Job for jobs without a document =
+(GHSA-q2q8-6pq2-j2rp)
+- SECURITY-3.1: Fixed a multipart form data parsing bug =
+(GHSA-r3w6-72jx-qfpx)
+- SECURITY-3.1: Fixed a race condition that allowed a job to be =
+processed and freed twice (GHSA-9w48-3pcp-4vhf)
+- Added `papplSystemSetHostNameCallback` function to provide an =
+alternate way to record host name changes on the local system.
+- Added a HTTP timeout for in-progress requests.
+- Updated the default "document-format-preferred" value to take into =
+account the native driver format (Issue #445)
+- Updated to map a `NULL` print group to unauthenticated printing (Issue =
+#450)
+- Updated Host: header validation to handle more cases.
+- Fixed `papplDeviceWrite` which could produce a 0-length write call =
+that was problematic for some USB printers (Issue #434)
+- Fixed issues with password authentication in the web interface (Issue =
+#435)
+- Fixed Set-Printer-Attributes for some attributes (Issue #440)
+- Fixed a buffering issue in the HTTP monitor for USB gadget printing =
+(Issue #440)
+- Fixed a SNMP issue for invalid OIDs (Issue #440)
+- Fixed document-format validation for Print-Job/Send-Document requests =
+(Issue #444)
+- Fixed support for `PAPPL_SOPTIONS_WEB_REMOTE` (Issue #447)
+- Fixed a potential busy loop in `papplSystemRun` (Issue #449)
+- Fixed delayed shutdown while waiting for devices (Issue #451)
+- Fixed the default hostname assigned by `papplSystemSetHostName` (Issue =
+#452)
+- Fixed a crash when running a server in the background on Windows =
+(Issue #455)
+- Fixed a potential string overrun issue when loading .strings files.
+- Fixed non-mDNS hostname support.
+- Fixed a compatibility issue with older versions of Android.
+- Fixed ECDSA P256 certificate generation with OpenSSL.
 
 Enjoy!
 
